@@ -1,0 +1,298 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.navbar {
+  background-color: #2d8659;
+  padding: 15px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.yellw {
+  color: orange;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ddd;
+}
+
+nav a.active {
+  background-color: #4caf50;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.gallery-header {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.gallery-header h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.gallery-header h3 {
+  font-size: 18px;
+  color: #666;
+  margin: 0;
+  font-weight: normal;
+}
+
+.offers-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.offer-card {
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.offer-left {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: bold;
+  padding: 20px;
+}
+
+.offer-left.green {
+  background-color: #4caf50;
+}
+
+.offer-left.orange {
+  background-color: #ff9800;
+}
+
+.offer-left.blue {
+  background-color: #2196f3;
+}
+
+.percentage {
+  font-size: 32px;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.off {
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.offer-right {
+  flex: 1;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.offer-right h4 {
+  font-size: 20px;
+  color: #333;
+  margin: 0 0 8px 0;
+  font-weight: 600;
+}
+
+.offer-right p {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+}
+
+.coupon-code {
+  align-self: flex-start;
+  background-color: #f0f0f0;
+  border: 2px dashed #ccc;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.coupon-code:hover {
+  background-color: #e0e0e0;
+  border-color: #999;
+}
+
+footer {
+  background-color: #2d8659;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: auto;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .gallery-header {
+    padding: 30px 15px;
+  }
+
+  .gallery-header h2 {
+    font-size: 28px;
+  }
+
+  .gallery-header h3 {
+    font-size: 16px;
+  }
+
+  .offers-section {
+    padding: 15px;
+  }
+
+  .offer-card {
+    flex-direction: column;
+  }
+
+  .offer-left {
+    width: 100%;
+    padding: 15px;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .offer-left.green {
+    background-color: #4caf50;
+  }
+
+  .offer-left.orange {
+    background-color: #ff9800;
+  }
+
+  .offer-left.blue {
+    background-color: #2196f3;
+  }
+
+  .percentage {
+    font-size: 24px;
+  }
+
+  .offer-right {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .coupon-code {
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  nav ul {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .gallery-header h2 {
+    font-size: 24px;
+  }
+
+  .gallery-header h3 {
+    font-size: 14px;
+  }
+
+  .offer-right h4 {
+    font-size: 18px;
+  }
+
+  .offer-right p {
+    font-size: 13px;
+  }
+}

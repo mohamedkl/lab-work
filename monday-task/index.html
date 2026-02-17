@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Library Management System</h1>
+        </header>
+
+        <main>
+            <div class="menu-section">
+                <h2>Main Menu</h2>
+                <div class="menu-buttons">
+                    <button id="addBookBtn" class="btn btn-primary">➕ Add New Book</button>
+                    <button id="borrowBookBtn" class="btn btn-secondary">📖 Borrow Book</button>
+                    <button id="returnBookBtn" class="btn btn-secondary">📚 Return Book</button>
+                    <button id="showReportBtn" class="btn btn-info">📊 Show Library Report</button>
+                </div>
+            </div>
+
+            <div class="forms-section">
+                <!-- Add Book Form -->
+                <div id="addBookForm" class="form-container hidden">
+                    <h3>Add New Book</h3>
+                    <form id="addBookFormElement">
+                        <div class="form-group">
+                            <label for="bookTitle">Book Title:</label>
+                            <input type="text" id="bookTitle" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="authorName">Author Name:</label>
+                            <input type="text" id="authorName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="numCopies">Number of Copies:</label>
+                            <input type="number" id="numCopies" min="1" required>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-success">Add Book</button>
+                            <button type="button" class="btn btn-cancel" onclick="hideForm('addBookForm')">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Borrow Book Form -->
+                <div id="borrowBookForm" class="form-container hidden">
+                    <h3>Borrow Book</h3>
+                    <form id="borrowBookFormElement">
+                        <div class="form-group">
+                            <label for="borrowTitle">Book Title:</label>
+                            <input type="text" id="borrowTitle" required>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-success">Borrow Book</button>
+                            <button type="button" class="btn btn-cancel" onclick="hideForm('borrowBookForm')">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Return Book Form -->
+                <div id="returnBookForm" class="form-container hidden">
+                    <h3>Return Book</h3>
+                    <form id="returnBookFormElement">
+                        <div class="form-group">
+                            <label for="returnTitle">Book Title:</label>
+                            <input type="text" id="returnTitle" required>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-success">Return Book</button>
+                            <button type="button" class="btn btn-cancel" onclick="hideForm('returnBookForm')">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Messages Section -->
+            <div id="messageContainer" class="message-container"></div>
+
+            <!-- Library Report Section -->
+            <div id="reportSection" class="report-section hidden">
+                <h2>📊 Library Report</h2>
+                <div id="reportContent"></div>
+                <button class="btn btn-cancel" onclick="hideReport()">Close Report</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

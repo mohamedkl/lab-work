@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Fruits & Vegetables</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .product-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-img {
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .product-img:hover {
+      transform: scale(1.05);
+    }
+
+    .add-to-cart-btn {
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .add-to-cart-btn:hover {
+      background-color: #0056b3;
+      transform: translateY(-2px);
+    }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .card-title {
+      flex-grow: 0;
+    }
+
+    .price {
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a href="#" class="navbar-brand fw-bold"><i class="bi bi-cart3 me-2"></i>Fresh<span
+          class="text-warning">Mart</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="../first-page/first-page.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="#" class="nav-link active">Shop</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Bakery</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Dairy</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Offers</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Recipes</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Careers</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Privacy Policy</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Terms of Service</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Weekly Ads</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Events</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Faq</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="breadcrumb-section py-3 bg-light">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="../first-page/first-page.html" class="text-decoration-none">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Fresh Produce</li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Fresh Fruits & Vegetables</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm position-relative product-card">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-success">ORGANIC</span>
+            <img src="../../data/apple.avif" class="card-img-top product-img" alt="Apple" />
+            <div class="card-body text-center">
+              <h3 class="card-title h5">Red Apples</h3>
+              <div class="price h4 text-success mb-3">$2.99 / lb</div>
+              <button class="btn btn-primary w-100 add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm product-card">
+            <img src="../../data/banana.avif" class="card-img-top product-img" alt="Banana" />
+            <div class="card-body text-center">
+              <h3 class="card-title h5">Ripe Bananas</h3>
+              <div class="price h4 text-success mb-3">$0.59 / lb</div>
+              <button class="btn btn-primary w-100 add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm position-relative product-card">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-success">ORGANIC</span>
+            <img src="../../data/four.avif" class="card-img-top product-img" alt="Tomato" />
+            <div class="card-body text-center">
+              <h3 class="card-title h5">Cherry Tomatoes</h3>
+              <div class="price h4 text-success mb-3">$3.99 / lb</div>
+              <button class="btn btn-primary w-100 add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm product-card">
+            <img src="../../data/carrot.avif" class="card-img-top product-img" alt="Carrot" />
+            <div class="card-body text-center">
+              <h3 class="card-title h5">Fresh Carrots</h3>
+              <div class="price h4 text-success mb-3">$1.29 / bunch</div>
+              <button class="btn btn-primary w-100 add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer bg-dark text-white py-3 mt-5">
+    <div class="container text-center">
+      <p>&copy; 2026 My Website. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
